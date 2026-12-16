@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>From Funding to Integrity: A Population-Wide Reconstruction of Sybil-Resistance Signals | cxclrfx</title>
+  <meta name="description" content="A frozen participant-level reconstruction across 9,991 Gitcoin donors, with 529,016 admitted events, 471 reconstructed clusters and 4,279 wallets surfaced for review.">
+  <meta name="author" content="cxclrfx">
+  <meta name="robots" content="index, follow">
+  <meta name="keywords" content="Gitcoin, quadratic funding, Sybil resistance, funding integrity, wallet analytics, Arbitrum, on-chain analysis, population-wide reconstruction">
+  <link rel="canonical" href="https://cxclrfx.github.io/Population-Wide-Sybil-Evidence-Reconstruction/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="From Funding to Integrity: A Population-Wide Reconstruction of Sybil-Resistance Signals">
+  <meta property="og:description" content="A frozen participant-level reconstruction across 9,991 Gitcoin donors, with 529,016 admitted events, 471 reconstructed clusters and 4,279 wallets surfaced for review.">
+  <meta property="og:url" content="https://cxclrfx.github.io/Population-Wide-Sybil-Evidence-Reconstruction/">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "From Funding to Integrity: A Population-Wide Reconstruction of Sybil-Resistance Signals",
+  "description": "A frozen participant-level reconstruction across 9,991 Gitcoin donors, with 529,016 admitted events, 471 reconstructed clusters and 4,279 wallets surfaced for review.",
+  "author": {
+    "@type": "Person",
+    "name": "cxclrfx"
+  },
+  "url": "https://cxclrfx.github.io/Population-Wide-Sybil-Evidence-Reconstruction/",
+  "mainEntityOfPage": "https://cxclrfx.github.io/Population-Wide-Sybil-Evidence-Reconstruction/",
+  "inLanguage": "en",
+  "keywords": [
+    "Gitcoin",
+    "quadratic funding",
+    "Sybil resistance",
+    "funding integrity",
+    "wallet analytics",
+    "Arbitrum",
+    "on-chain analysis",
+    "population-wide reconstruction"
+  ],
+  "sameAs": "https://github.com/cxclrfx/Population-Wide-Sybil-Evidence-Reconstruction"
+}
+  </script>
+  <style>
+    :root{color-scheme:light;--ink:#172b3b;--muted:#516575;--rule:#d8e1e8;--accent:#17586a;--paper:#fff;--soft:#f3f7f8}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    main,footer{max-width:900px;margin:auto;padding:0 28px}
+    header{padding:52px 0 30px;border-bottom:1px solid var(--rule)}
+    .kicker{color:var(--accent);font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700;margin:0 0 16px}
+    h1{font-size:clamp(2rem,4.7vw,3rem);line-height:1.15;letter-spacing:-.035em;margin:0 0 18px;font-weight:680;overflow-wrap:anywhere}
+    .byline{color:var(--muted);margin:0 0 22px}
+    a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}
+    a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+    nav{display:flex;flex-wrap:wrap;gap:12px}
+    .primary,.secondary{padding:10px 16px;text-decoration:none;border:1px solid var(--accent);border-radius:5px;font-weight:600}
+    .primary{color:white;background:var(--accent)}.secondary{color:var(--accent)}
+    .metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:26px 0 0}
+    .metric{background:var(--soft);border:1px solid var(--rule);padding:18px;border-radius:6px;min-width:0}
+    .metric strong{display:block;font:600 clamp(1.55rem,4vw,2.1rem)/1.3 Georgia,serif;overflow-wrap:anywhere}
+    .metric span{display:block;color:var(--muted);font-size:.88rem;margin-top:8px}
+    section{padding:28px 0;border-bottom:1px solid var(--rule)}
+    h2{font-size:1.28rem;margin:0 0 12px;line-height:1.3}
+    p{margin:0 0 12px}p:last-child{margin-bottom:0}
+    ul{margin:10px 0;padding-left:22px}li{margin:5px 0}
+    table{width:100%;border-collapse:collapse;font-size:.94rem;margin:12px 0 18px}
+    th,td{border-bottom:1px solid var(--rule);padding:9px 10px;text-align:left;overflow-wrap:anywhere}th{background:var(--soft)}
+    footer{padding-top:24px;padding-bottom:40px;color:var(--muted);font-size:.87rem}
+    @media(max-width:480px){main,footer{padding-left:18px;padding-right:18px}header{padding-top:34px}.metrics{grid-template-columns:1fr 1fr}.metric{padding:12px}th,td{padding:8px 5px}}
+    @media(max-width:340px){.metrics{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="kicker">Blockchain analytics · Funding integrity</p>
+    <h1>From Funding to Integrity: A Population-Wide Reconstruction of Sybil-Resistance Signals</h1>
+    <p class="byline">cxclrfx · Frozen aggregate case study</p>
+    <nav aria-label="Publication resources">
+      <a class="primary" href="https://github.com/cxclrfx/Population-Wide-Sybil-Evidence-Reconstruction/blob/main/README.md">Read the complete case study</a>
+      <a class="secondary" href="https://github.com/cxclrfx/Population-Wide-Sybil-Evidence-Reconstruction">GitHub repository</a>
+    </nav>
+    <div class="metrics" aria-label="Published results">
+      <div class="metric"><strong>9,991 / 9,991</strong><span>Donors with complete acquisition</span></div>
+      <div class="metric"><strong>529,016</strong><span>Admitted events</span></div>
+      <div class="metric"><strong>340,631</strong><span>Evidence relationships</span></div>
+      <div class="metric"><strong>471</strong><span>Reconstructed clusters</span></div>
+      <div class="metric"><strong>4,279</strong><span>Wallets surfaced for review</span></div>
+    </div>
+  </header>
+  <section>
+    <h2>Corpus and scope</h2>
+    <p>The frozen corpus covers Gitcoin Open Source funding rounds 863, 865 and 867 on Arbitrum. The observation window is 3 March to 23 April 2025, as documented in the provenance file. All 9,991 donors are included in the documented acquisition and analytical population.</p>
+  </section>
+  <section>
+    <h2>Reconciled results</h2>
+    <table><thead><tr><th>Measure</th><th>Frozen result</th></tr></thead><tbody><tr><td>Observed source events</td><td>529,017</td></tr><tr><td>Events admitted</td><td>529,016</td></tr><tr><td>Accepted evidence edges</td><td>8,387</td></tr><tr><td>Informational edges</td><td>332,244</td></tr><tr><td>Cluster members</td><td>2,684</td></tr><tr><td>Recorded analysis runtime</td><td>292.453 s</td></tr></tbody></table><p>The release reports an aggregate account, with separately documented acquisition, analytical admission, relationships, cluster membership and integrity checks.</p>
+  </section>
+  <section>
+    <h2>Interpretation</h2>
+    <p>Review wallets are not confirmed Sybils; clusters do not establish common control. Acquisition completeness refers to the documented provider and observation window. The aggregate release does not itself permit independent wallet-level reconstruction or establish comparative detection performance.</p>
+  </section>
+  <section>
+    <h2>Publication and evidence</h2>
+    <ul>
+      <li><a href="https://github.com/cxclrfx/Population-Wide-Sybil-Evidence-Reconstruction/blob/main/RESULTS.json">Machine-readable results</a></li>
+      <li><a href="https://github.com/cxclrfx/Population-Wide-Sybil-Evidence-Reconstruction/blob/main/PROVENANCE.md">Corpus provenance</a></li>
+      <li><a href="https://github.com/cxclrfx/Population-Wide-Sybil-Evidence-Reconstruction/blob/main/INTEGRITY.json">Integrity report</a></li>
+      <li><a href="https://github.com/cxclrfx/Population-Wide-Sybil-Evidence-Reconstruction/blob/main/CLAIM_BOUNDARIES.md">Claim boundaries</a></li>
+      <li><a href="https://github.com/cxclrfx/Population-Wide-Sybil-Evidence-Reconstruction/blob/main/SHA256SUMS">Release checksums</a></li>
+
+    </ul>
+  </section>
+  <section>
+    <h2>Rights and attribution</h2>
+    <p>The linked six-file aggregate release and its existing terms remain unchanged. This page is an additional publication index; it is not part of the frozen checksum manifest.</p>
+    <p>Source: the public repository and its linked publication materials. This page summarizes the recorded results; the original documents remain authoritative.</p>
+  </section>
+</main>
+<footer>cxclrfx · Research publication index · <a href="https://github.com/cxclrfx/Population-Wide-Sybil-Evidence-Reconstruction">Original repository</a></footer>
+</body>
+</html>
